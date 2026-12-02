@@ -56,5 +56,3 @@ I share notes on:
 I'm always happy to talk about recommendation systems, AI applications, and interesting side projects.
 
 ---
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=3Justice&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
