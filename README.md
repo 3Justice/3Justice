@@ -1,48 +1,60 @@
-# Hello there 👋 
+<h1 align="center">Hi, I'm Sean Ian</h1>
 
-### I'm Sean Ian, 
+<p align="center">
+  Backend engineer focused on recommender systems and AI-native applications.
+</p>
 
-A student at Beijing University of Posts and Telecommunications, China, pursuing a bachelor’s degree in Artificial Intelligence. 👨🏻‍💻 
-
-
-### 💼  Things that I'm currently working on: 
-* Pursuing a bachelor's degree in Artificial Intelligence.
-* Participating in the DataWhale open-source community, learning about artificial intelligence and looking forward to making contributions.
-* Studying JAVA and GO, aspiring to become a   developer.
-* Exploring more cutting-edge technologies.  
-* Looking forward to finding more internship opportunities in the coming year.
-* 🔜
-
-### 🌱 Challenges that I’m currently challenging myself:
-Feeling that my current knowledge is quite limited and facing the pressure of job hunting, I realize the need to rapidly expand my knowledge base. My goal is to quickly meet the requirements for a development position while striving to maintain a balance between learning and life.
-
-* Learn to code 6-9 hours a day with no distraction ( One or two day off a week. ) 
-* Read a book a week
-* Workout 3 days in a row and take a day break 
-* Avoid the over using social media
-* Adapting the minimalism life style
-* 🔜
-
- 
- **Languages and Frameworks:**
-* python
-* C++
-* JAVA
-* GO
-* SQL
-* git
-* linux
-* Redis
-* Springboot
-
-**Connect with me:**
-* ysy12317@outlook.com
-
-
-Do ⭐ my repository if you find my project interesting, at least your star could make someone's day.  
-
-<img src="https://komarev.com/ghpvc/?username=3Justice" alt="3Justice" />
-
-![3Justice's Github stats](https://github-readme-stats.vercel.app/api?username=3Justice&show_icons=true)
+<p align="center">
+  BUPT graduate · Recommendation Systems · LLM Applications · Build in public
+</p>
 
 ---
+
+### About
+
+I graduated from Beijing University of Posts and Telecommunications with a bachelor's degree in Artificial Intelligence.
+
+I'm currently working as a backend engineer on recommendation systems at a tech company. My interests sit at the intersection of recommender systems, LLM applications, and reliable backend engineering.
+
+I also write about the first year of my career, the impact of AI on engineers, and how to build a sustainable life around work.
+
+### Currently
+
+- Working on production backend services for recommendation systems.
+- Exploring LLM-powered recommendation, RAG, agents, and evaluation workflows.
+- Documenting real experiments, failures, and lessons from my first year as an engineer.
+- Keeping a simple life system around training, sleep, deep work, and writing.
+
+### Focus
+
+- Recommendation systems: recall, ranking, real-time serving, experimentation
+- AI engineering: RAG, tool use, evaluation, observability, cost and latency
+- Backend systems: APIs, caching, data pipelines, reliability
+- Developer productivity: AI-assisted coding and practical automation
+
+### Tech I use
+
+`Python` `C++` `Java` `Go` `SQL`  
+`Redis` `Linux` `Git` `Spring Boot`
+
+Currently exploring: `LLM applications` `RAG` `agents` `recommendation systems`
+
+### Writing
+
+I share notes on:
+
+- AI x Recommender Systems
+- The first year of a new graduate's career
+- Building side projects in public
+- Sustainable routines for engineers
+
+### Connect
+
+- Email: ysy12317@outlook.com
+- X: [@your_handle](https://x.com/your_handle)
+
+I'm always happy to talk about recommendation systems, AI applications, and interesting side projects.
+
+---
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=3Justice&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
